@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+  font-family: Arial, sans-serif;
+}
+
+/* Canvas ocupa a tela toda */
+canvas {
+  display: block;
+}
+
+/* Controles mobile */
+#controls {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  z-index: 10;
+  pointer-events: auto;
+}
+
+/* Botões */
+button {
+  font-size: 24px;
+  padding: 15px 20px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.1s, background 0.2s;
+}
+
+/* Ao pressionar */
+button:active {
+  transform: scale(0.9);
+  background: rgba(255, 180, 180, 0.9);
+}
+
+/* Responsivo (telas maiores) */
+@media (min-width: 768px) {
+  button {
+    font-size: 28px;
+    padding: 18px 24px;
+  }
+}
